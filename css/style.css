@@ -1,0 +1,111 @@
+/* styling with id */
+#section1{
+    color: blue;
+    background-color: antiquewhite;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 25px;
+}
+
+#section2 {
+    color: beige;
+    background-color: blueviolet;
+    font-weight: bold;
+    font-style: italic;
+    font-size: 25px;
+}
+
+.paraclass {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: rgb(93, 192, 31);
+    background-color: brown;
+
+}
+
+#section3 {
+    color: bisque;
+}
+
+p {
+    text-decoration: underline;
+}
+
+/* CSS grid */
+/* on each row indicate the grid area to appear as per the n.o of partions in the grid e.g 10spannables to work */
+#grid-container {
+    display: grid;
+    grid-template-areas: 
+    'a a a a a a a a a a'
+    'b b c c c c c c d d'
+    'e e e e e e e e e e'
+    'f f g g g h h h 1 1'
+    'j j j j j j j j j j'
+    ;
+}
+
+#section1 {
+    grid-area: a;
+    padding: 2px;
+    margin: 4px;
+}
+
+#section2 {
+    grid-area: b;
+    padding: 2px;
+    margin: 4px;
+
+}
+
+#section3 {
+    grid-area: c;
+    padding: 2px;
+    margin: 4px;
+
+}
+
+#section4 {
+    grid-area: d;
+    padding: 2px;
+    margin: 4px;
+}
+
+#divform {
+    grid-area: e;
+    padding: 2px;
+    margin: 4px;
+
+}
+
+#divcard1 {
+    grid-area: f;
+    padding: 2px;
+    margin: 4px;
+
+}
+
+#divcard2 {
+    grid-area: g;
+    padding: 2px;
+    margin: 4px;
+
+}
+
+#divcard3 {
+    grid-area: h;
+    padding: 2px;
+    margin: 4px;
+
+}
+
+#divcard4 {
+    grid-area: i;
+    padding: 2px;
+    margin: 4px;
+
+} 
+
+#divfooter {
+    grid-area: j;
+    padding: 2px;
+    margin: 4px;
+
+}
